@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Runty Studio</title>
+<meta name="description" content="Runty Studio, petit studio indépendant de jeux mobiles. / A tiny independent mobile game studio.">
+<link rel="icon" href="favicon.png">
+<!--
+	Page d'accueil du site du studio, en ligne sur https://runtystudio.github.io
+	(GitHub Pages, dépôt runtystudio.github.io du compte GitHub du studio).
+	Le site entier est dans docs/site/ : envoyer le contenu de ce dossier dans
+	le dépôt. Un dossier par jeu (brainrot-jumper/ : politique de
+	confidentialité, conditions d'utilisation, icône). app-ads.txt (AdMob) à
+	la racine, à ajouter quand le compte AdMob existe.
+	Quand le jeu est publié : remplacer « Bientôt sur Google Play » par le lien
+	de sa fiche.
+-->
+<style>
+	:root { color-scheme: light dark; --text: #1e1638; --muted: #5d5873; --bg: #fffaf0; --card: #ffffff; --line: #e2d7c1; --accent: #2f7fd0; --pill: #ffe27a; }
+	@media (prefers-color-scheme: dark) { :root { --text: #f3eefc; --muted: #b9b2cc; --bg: #17132b; --card: #211b3b; --line: #3a325c; --accent: #7cb8ff; --pill: #5a4a12; } }
+	* { box-sizing: border-box; }
+	body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+	main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+	header h1 { font-size: 2.2rem; line-height: 1.1; margin: 0; letter-spacing: -0.02em; }
+	header p { color: var(--muted); margin: 6px 0 0; }
+	.lang { margin: 12px 0 28px; }
+	.lang a, .muted { color: var(--muted); }
+	a { color: var(--accent); }
+	.game { display: flex; gap: 20px; align-items: flex-start; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; }
+	.game img { width: 112px; height: 112px; border-radius: 24px; flex: none; }
+	.game h2 { margin: 0 0 4px; font-size: 1.35rem; }
+	.game p { margin: 0 0 10px; }
+	.pill { display: inline-block; background: var(--pill); border-radius: 999px; padding: 2px 12px; font-size: 0.9rem; font-weight: 600; }
+	.links a { margin-right: 14px; white-space: nowrap; }
+	h3 { font-size: 1.05rem; margin: 32px 0 6px; }
+	footer { margin-top: 32px; font-size: 0.9rem; color: var(--muted); }
+	hr { border: 0; border-top: 2px solid var(--line); margin: 48px 0 28px; }
+	@media (max-width: 520px) { .game { flex-direction: column; } .game img { width: 96px; height: 96px; } }
+</style>
+</head>
+<body>
+<main>
+
+<section id="fr" lang="fr">
+<header>
+	<h1>Runty Studio</h1>
+	<p>Un petit studio indépendant qui fait des jeux mobiles colorés.</p>
+</header>
+<p class="lang"><a href="#en">English below</a></p>
+
+<article class="game">
+	<img src="brainrot-jumper/icone.png" alt="Icône de Brainrot Jumper">
+	<div>
+		<h2>Brainrot Jumper</h2>
+		<p>Saute de plateforme en plateforme, toujours plus haut dans le ciel, avec ta collection de brainrots en pixel art. Gratuit, sans achat intégré.</p>
+		<p><span class="pill">Bientôt sur Google Play</span></p>
+		<p class="links">
+			<a href="brainrot-jumper/politique-de-confidentialite.html">Politique de confidentialité</a>
+			<a href="brainrot-jumper/conditions-d-utilisation.html">Conditions d'utilisation</a>
+		</p>
+	</div>
+</article>
+
+<h3>Contact</h3>
+<p><a href="mailto:runty.studio@gmail.com">runty.studio@gmail.com</a></p>
+
+<footer>
+	<p><strong>Mentions légales.</strong> Éditeur : Runty Studio, développeur indépendant (France), <a href="mailto:runty.studio@gmail.com">runty.studio@gmail.com</a>. Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Ce site n'utilise ni cookie ni outil de mesure d'audience.</p>
+</footer>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<header>
+	<h1>Runty Studio</h1>
+	<p>A tiny independent studio making colorful mobile games.</p>
+</header>
+<p class="lang"><a href="#fr">Version française plus haut</a></p>
+
+<article class="game">
+	<img src="brainrot-jumper/icone.png" alt="Brainrot Jumper icon">
+	<div>
+		<h2>Brainrot Jumper</h2>
+		<p>Jump from platform to platform, higher and higher into the sky, with your collection of pixel-art brainrots. Free, no in-app purchases.</p>
+		<p><span class="pill">Coming soon on Google Play</span></p>
+		<p class="links">
+			<a href="brainrot-jumper/politique-de-confidentialite.html#en">Privacy Policy</a>
+			<a href="brainrot-jumper/conditions-d-utilisation.html#en">Terms of Use</a>
+		</p>
+	</div>
+</article>
+
+<h3>Contact</h3>
+<p><a href="mailto:runty.studio@gmail.com">runty.studio@gmail.com</a></p>
+
+<footer>
+	<p><strong>Legal notice.</strong> Publisher: Runty Studio, independent developer (France), <a href="mailto:runty.studio@gmail.com">runty.studio@gmail.com</a>. Host: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. This site uses no cookies and no analytics.</p>
+</footer>
+</section>
+
+</main>
+</body>
+</html>
